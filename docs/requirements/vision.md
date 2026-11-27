@@ -24,3 +24,30 @@ Nicht Teil dieses Projekts:
 - Benutzerkonten mit Passwort oder Online-Speicherung.
 - Sprachausgabe.
 - Eingabe eigener Wörter durch den Nutzer.
+
+
+## 2. Ziele
+
+**Oberziel (Z0):** Bequemes Lernen einer Fremdsprache, sowohl für korrekte Rechtschreibung als auch für Wörter und Phrasen, die in der gesprochenen Alltagssprache tatsächlich verwendet werden (einschließlich Slang).
+
+**Teilziele:**
+- **Z1:** Stures Pauken wird durch abwechslungsreiche Aufgaben ersetzt: Das Programm wechselt zwischen drei Aufgabentypen.
+  - Z1.1: Übersetzung eintippen
+  - Z1.2: Aus vier Vorschlägen auswählen
+  - Z1.3: In die Gegenrichtung übersetzen
+- **Z2:** Besondere Aufmerksamkeit gilt dem Slang der gelernten Sprache.
+- **Z3:** Der Nutzer sieht seinen Lernfortschritt und kann daran ablesen, wie viel er noch lernen muss und wie er vorankommt.
+  - Z3.1: Anzahl gelernter Wörter anzeigen
+  - Z3.2: Anteil richtiger Antworten in Prozent anzeigen
+- **Z4:** Der Nutzer lernt aus seinen Fehlern: Falsch beantwortete Wörter und Phrasen werden wiederholt, bis er sie sich durch die Korrektur seiner Fehler einprägt.
+  - Z4.1: Sofortige Wiederholung in derselben Lerneinheit
+  - Z4.2: Wiederholung in einer späteren Lerneinheit
+
+
+## 3. Zielbaum
+
+![Zielbaum](zielbaum.png)
+
+- **UND:** Z1–Z4 sind alle nötig; ebenso alle drei Aufgabentypen (Z1.1–Z1.3) und beide Kennzahlen (Z3.1, Z3.2).
+- **ODER:** Sofortige oder spätere Wiederholung (Z4.1, Z4.2) trägt jeweils allein zum Lernen aus Fehlern bei.
+- **Konflikt:** Die sofortige Wiederholung (Z4.1) zeigt dieselben Inhalte erneut und steht damit im Konflikt zu abwechslungsreichen Aufgaben (Z1).
