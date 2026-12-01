@@ -20,7 +20,7 @@
 | EP-03 Abwechslungsreiche Aufgaben | US-05, US-06, US-07, US-08 | Z1 |
 | EP-04 Slang lernen | US-09 | Z2 |
 | EP-05 Aus Fehlern lernen | US-10, US-11, US-12 | Z4 |
-| EP-06 Lernfortschritt | US-13 | Z3 |
+| EP-06 Lernfortschritt | US-13, US-14 | Z3 |
 
 ---
 
@@ -160,3 +160,11 @@ Als Lernender möchte ich je Thema sehen, wie viele Wörter ich gelernt habe und
 |---|---|
 | AK-13.1 | **Gegeben** das Thema „Reisen“ hat 15 Wörter, davon 6 gelernt, **wenn** ich den Lernfortschritt aufrufe, **dann** zeigt das System „6 von 15 Wörtern gelernt“. |
 | AK-13.2 | **Gegeben** ich habe im Thema „Reisen“ bisher 20 Antworten gegeben, davon 15 richtig, **wenn** ich den Lernfortschritt aufrufe, **dann** zeigt das System „75 % richtig“. |
+
+### US-14 Ergebnis der Lerneinheit anzeigen (Z3.2)
+Als Lernender möchte ich nach jeder Lerneinheit sehen, wie viele Aufgaben ich richtig beantwortet habe, um meinen Lernerfolg sofort einzuschätzen.
+
+| ID | Akzeptanzkriterium |
+|---|---|
+| AK-14.1 | **Gegeben** ich habe in einer Lerneinheit 7 der 10 Aufgaben richtig beantwortet, **wenn** die Lerneinheit endet, **dann** zeigt das System „7 von 10 richtig“. |
+| AK-14.2 | **Gegeben** ich habe 7 der 10 Aufgaben richtig beantwortet und am Ende ein Wort bei der Wiederholung richtig beantwortet, **wenn** die Lerneinheit endet, **dann** zeigt das System weiterhin „7 von 10 richtig“ (Wiederholungen zählen nicht zum Ergebnis). |
