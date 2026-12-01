@@ -18,6 +18,7 @@ Der Vokabeltrainer ist ein Konsolenprogramm. Er:
 - wiederholt falsch beantwortete Wörter und zeigt gut beherrschte seltener.
 - zeigt den Lernfortschritt je Thema an.
 - verwaltet mehrere lokale Nutzerprofile auf einem Rechner (ohne Passwort),  jeweils mit eigenem Lernfortschritt.
+- unterstützt zwei Sprachpaare in beide Richtungen, der Nutzer wählt die Lernrichtung: Englisch -> Deutsch, Russisch -> Deutsch, Deutsch -> Englisch, Deutsch -> Russisch.
 
 Nicht Teil dieses Projekts:
 - grafische Oberfläche und mobile App (mögliche spätere Erweiterungen).
