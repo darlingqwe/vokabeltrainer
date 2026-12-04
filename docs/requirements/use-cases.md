@@ -107,3 +107,13 @@
 | **Alternativen** | 3a. Im Thema wurde noch keine Antwort gegeben: Das System zeigt „0 von Y Wörtern gelernt“ und „noch keine Antworten“. |
 | **Priorität / Häufigkeit** | siehe Priorisierung / mittel |
 | **User Stories** | US-13 |
+
+
+## 3. Aktivitätsdiagramm zu UC-04 „Lerneinheit durchführen“
+
+![Aktivitätsdiagramm UC-04](aktivitaetsdiagramm-uc04.png)
+
+- Swimlanes zeigen die Zuständigkeit: Lernender und System.
+- Rauten mit Frage sind Entscheidungen mit Bedingungen in eckigen Klammern. Leere Rauten führen Zweige zusammen.
+- Die Schleife [nein] wiederholt die Schritte, bis 10 Aufgaben bearbeitet sind.
+- "Fehler wiederholen (UC-05)" wird nur ausgeführt, wenn Fehler vorhanden sind («extend»).
