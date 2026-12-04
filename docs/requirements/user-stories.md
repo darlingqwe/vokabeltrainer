@@ -8,8 +8,8 @@
 |---|---|
 | Lerneinheit | Folge von 10 Aufgaben zu einem Thema in einer Lernrichtung |
 | gelernt | Ein Wort gilt als gelernt, wenn es dreimal hintereinander richtig beantwortet wurde. |
-| Slang | Umgangssprachlicher Ausdruck, in jedem Thema enthalten und mit „[Slang]“ gekennzeichnet |
-| Artikel | Deutsche Nomen werden mit Artikel gespeichert, angezeigt und abgefragt (z. B. „das Haus“). Englische und russische Wörter werden ohne Artikel verwendet. |
+| Slang | Umgangssprachlicher Ausdruck, in jedem Thema enthalten und mit "[Slang]" gekennzeichnet |
+| Artikel | Deutsche Nomen werden mit Artikel gespeichert, angezeigt und abgefragt (z. B. "das Haus"). Englische und russische Wörter werden ohne Artikel verwendet. |
 
 ## Übersicht
 
@@ -32,18 +32,19 @@ Als Lernender möchte ich ein Profil mit meinem Namen anlegen, um meinen eigenen
 
 | ID | Akzeptanzkriterium |
 |---|---|
-| AK-01.1 | **Gegeben** es gibt kein Profil „Anna“, **wenn** ich ein Profil „Anna“ anlege, **dann** erscheint „Anna“ in der Profilliste. |
-| AK-01.2 | **Gegeben** es gibt das Profil „Anna“, **wenn** ich erneut ein Profil „Anna“ anlege, **dann** lehnt das System dies mit einer Meldung ab. |
+| AK-01.1 | **Gegeben** es gibt kein Profil "Anna", **wenn** ich ein Profil "Anna" anlege, **dann** erscheint "Anna" in der Profilliste. |
+| AK-01.2 | **Gegeben** es gibt das Profil "Anna", **wenn** ich erneut ein Profil "Anna" anlege, **dann** lehnt das System dies mit einer Meldung ab. |
 | AK-01.3 | **Gegeben** ein beliebiger Zustand, **wenn** ich einen leeren Namen eingebe, **dann** lehnt das System dies mit einer Meldung ab. |
+| AK-01.4 | **Gegeben** es gibt das Profil "Max", **wenn** ich ein Profil "max" anlege, **dann** lehnt das System dies mit einer Meldung ab. |
 
 ### US-02 Profil auswählen
 Als Lernender möchte ich beim Start mein Profil auswählen, um mit meinem bisherigen Lernfortschritt weiterzulernen.
 
 | ID | Akzeptanzkriterium |
 |---|---|
-| AK-02.1 | **Gegeben** die Profile „Anna“ und „Ben“, **wenn** ich „Anna“ wähle, **dann** wird Annas Lernfortschritt verwendet. |
-| AK-02.2 | **Gegeben** „Anna“ hat Wörter gelernt, **wenn** „Ben“ eine Lerneinheit bearbeitet, **dann** bleibt Annas Lernfortschritt unverändert. |
-| AK-02.3 | **Gegeben** „Anna“ hat Wörter gelernt, **wenn** ich das Programm beende, neu starte und „Anna“ wähle, **dann** ist Annas Lernfortschritt unverändert vorhanden. |
+| AK-02.1 | **Gegeben** die Profile "Anna" und "Ben", **wenn** ich "Anna" wähle, **dann** wird Annas Lernfortschritt verwendet. |
+| AK-02.2 | **Gegeben** "Anna" hat Wörter gelernt, **wenn** "Ben" eine Lerneinheit bearbeitet, **dann** bleibt Annas Lernfortschritt unverändert. |
+| AK-02.3 | **Gegeben** "Anna" hat Wörter gelernt, **wenn** ich das Programm beende, neu starte und "Anna" wähle, **dann** ist Annas Lernfortschritt unverändert vorhanden. |
 
 ---
 
@@ -56,7 +57,7 @@ Als Lernender möchte ich eine Lernrichtung wählen, um die Sprache zu lernen, d
 | ID | Akzeptanzkriterium |
 |---|---|
 | AK-03.1 | **Gegeben** ich habe ein Profil gewählt, **wenn** das System die Lernrichtungen anzeigt, **dann** sind genau diese vier wählbar: Englisch -> Deutsch, Deutsch -> Englisch, Russisch -> Deutsch, Deutsch -> Russisch. |
-| AK-03.2 | **Gegeben** ich habe „Deutsch -> Englisch“ gewählt, **wenn** eine Aufgabe „Übersetzung eintippen“ erscheint, **dann** zeigt das System ein deutsches Wort und erwartet die englische Übersetzung. |
+| AK-03.2 | **Gegeben** ich habe "Deutsch -> Englisch" gewählt, **wenn** eine Aufgabe "Übersetzung eintippen" erscheint, **dann** zeigt das System ein deutsches Wort und erwartet die englische Übersetzung. |
 
 ### US-04 Thema wählen
 Als Lernender möchte ich ein Thema wählen, um Wörter aus einem Bereich zu lernen, der mich interessiert.
@@ -64,7 +65,7 @@ Als Lernender möchte ich ein Thema wählen, um Wörter aus einem Bereich zu ler
 | ID | Akzeptanzkriterium |
 |---|---|
 | AK-04.1 | **Gegeben** ich habe eine Lernrichtung gewählt, **wenn** das System die Themen anzeigt, **dann** sind alle vorbereiteten Themen dieser Lernrichtung wählbar. |
-| AK-04.2 | **Gegeben** ich habe das Thema „Reisen“ gewählt, **wenn** eine Lerneinheit läuft, **dann** stammen alle abgefragten Wörter aus dem Thema „Reisen“. |
+| AK-04.2 | **Gegeben** ich habe das Thema "Reisen" gewählt, **wenn** eine Lerneinheit läuft, **dann** stammen alle abgefragten Wörter aus dem Thema "Reisen". |
 
 ---
 
@@ -76,26 +77,26 @@ Als Lernender möchte ich die Übersetzung eines Wortes selbst eintippen, um die
 
 | ID | Akzeptanzkriterium |
 |---|---|
-| AK-05.1 | **Gegeben** die Aufgabe zeigt „house“ (Englisch → Deutsch), **wenn** ich „das Haus“ eingebe, **dann** wertet das System die Antwort als richtig. |
-| AK-05.2 | **Gegeben** die Aufgabe zeigt „house“, **wenn** ich „ das haus “ eingebe, **dann** wertet das System die Antwort als richtig (Groß-/Kleinschreibung sowie Leerzeichen am Anfang und Ende werden ignoriert). |
-| AK-05.3 | **Gegeben** die Aufgabe zeigt „house“, **wenn** ich „die Maus“ eingebe, **dann** wertet das System die Antwort als falsch und zeigt die richtige Lösung „das Haus“ an. |
-| AK-05.4 | **Gegeben** die Aufgabe zeigt „house“, **wenn** ich „Haus“ ohne Artikel oder „der Haus“ eingebe, **dann** wertet das System die Antwort als falsch und zeigt die richtige Lösung „das Haus“ an. |
+| AK-05.1 | **Gegeben** die Aufgabe zeigt "house" (Englisch → Deutsch), **wenn** ich "das Haus" eingebe, **dann** wertet das System die Antwort als richtig. |
+| AK-05.2 | **Gegeben** die Aufgabe zeigt "house", **wenn** ich " das haus " eingebe, **dann** wertet das System die Antwort als richtig (Groß-/Kleinschreibung sowie Leerzeichen am Anfang und Ende werden ignoriert). |
+| AK-05.3 | **Gegeben** die Aufgabe zeigt "house", **wenn** ich "die Maus" eingebe, **dann** wertet das System die Antwort als falsch und zeigt die richtige Lösung "das Haus" an. |
+| AK-05.4 | **Gegeben** die Aufgabe zeigt "house", **wenn** ich "Haus" ohne Artikel oder "der Haus" eingebe, **dann** wertet das System die Antwort als falsch und zeigt die richtige Lösung "das Haus" an. |
 
 ### US-06 Aus vier Vorschlägen wählen (Z1.2)
 Als Lernender möchte ich die richtige Übersetzung aus vier Vorschlägen auswählen, um Wörter auch ohne exakte Schreibweise wiederzuerkennen.
 
 | ID | Akzeptanzkriterium |
 |---|---|
-| AK-06.1 | **Gegeben** eine Auswahlaufgabe zu „house“, **wenn** das System sie anzeigt, **dann** gibt es genau vier nummerierte Vorschläge: genau einer ist „das Haus“, die drei anderen sind Übersetzungen anderer Wörter desselben Themas. |
-| AK-06.2 | **Gegeben** eine Auswahlaufgabe zu „house“, **wenn** ich die Nummer von „das Haus“ eingebe, **dann** wertet das System die Antwort als richtig. |
-| AK-06.3 | **Gegeben** eine Auswahlaufgabe zu „house“, **wenn** ich die Nummer eines anderen Vorschlags eingebe, **dann** wertet das System die Antwort als falsch und zeigt die richtige Lösung an. |
+| AK-06.1 | **Gegeben** eine Auswahlaufgabe zu "house", **wenn** das System sie anzeigt, **dann** gibt es genau vier nummerierte Vorschläge: genau einer ist "das Haus", die drei anderen sind Übersetzungen anderer Wörter desselben Themas. |
+| AK-06.2 | **Gegeben** eine Auswahlaufgabe zu "house", **wenn** ich die Nummer von "das Haus" eingebe, **dann** wertet das System die Antwort als richtig. |
+| AK-06.3 | **Gegeben** eine Auswahlaufgabe zu "house", **wenn** ich die Nummer eines anderen Vorschlags eingebe, **dann** wertet das System die Antwort als falsch und zeigt die richtige Lösung an. |
 
 ### US-07 In die Gegenrichtung übersetzen (Z1.3)
 Als Lernender möchte ich Wörter auch in die Gegenrichtung übersetzen, um sie in beide Richtungen zu beherrschen.
 
 | ID | Akzeptanzkriterium |
 |---|---|
-| AK-07.1 | **Gegeben** die Lernrichtung „Englisch → Deutsch“, **wenn** eine Gegenrichtungsaufgabe „das Haus“ zeigt, **dann** erwartet das System „house“ als richtige Antwort. |
+| AK-07.1 | **Gegeben** die Lernrichtung "Englisch → Deutsch", **wenn** eine Gegenrichtungsaufgabe "das Haus" zeigt, **dann** erwartet das System "house" als richtige Antwort. |
 
 ### US-08 Aufgabentypen abwechseln (Z1)
 Als Lernender möchte ich, dass sich die Aufgabentypen abwechseln, um abwechslungsreich zu lernen.
@@ -115,8 +116,8 @@ Als Lernender möchte ich Slang-Ausdrücke innerhalb der Themen als solche erken
 | ID | Akzeptanzkriterium |
 |---|---|
 | AK-09.1 | **Gegeben** die vorbereiteten Inhalte, **wenn** ich ein beliebiges Thema betrachte, **dann** enthält es mindestens einen Slang-Ausdruck. |
-| AK-09.2 | **Gegeben** ein Wort ist als Slang gekennzeichnet, **wenn** es in einer Aufgabe angezeigt wird, **dann** steht „[Slang]“ daneben. |
-| AK-09.3 | **Gegeben** ein Wort ist nicht als Slang gekennzeichnet, **wenn** es in einer Aufgabe angezeigt wird, **dann** steht kein „[Slang]“ daneben. |
+| AK-09.2 | **Gegeben** ein Wort ist als Slang gekennzeichnet, **wenn** es in einer Aufgabe angezeigt wird, **dann** steht "[Slang]" daneben. |
+| AK-09.3 | **Gegeben** ein Wort ist nicht als Slang gekennzeichnet, **wenn** es in einer Aufgabe angezeigt wird, **dann** steht kein "[Slang]" daneben. |
 
 ---
 
@@ -128,7 +129,7 @@ Als Lernender möchte ich ein falsch beantwortetes Wort in derselben Lerneinheit
 
 | ID | Akzeptanzkriterium |
 |---|---|
-| AK-10.1 | **Gegeben** ich habe „das Haus“ in der laufenden Lerneinheit falsch beantwortet, **wenn** die übrigen Aufgaben der Lerneinheit bearbeitet sind, **dann** wird „das Haus“ am Ende der Lerneinheit noch einmal abgefragt. |
+| AK-10.1 | **Gegeben** ich habe "das Haus" in der laufenden Lerneinheit falsch beantwortet, **wenn** die übrigen Aufgaben der Lerneinheit bearbeitet sind, **dann** wird "das Haus" am Ende der Lerneinheit noch einmal abgefragt. |
 | AK-10.2 | **Gegeben** ich habe in der laufenden Lerneinheit alle Aufgaben richtig beantwortet, **wenn** die 10 Aufgaben bearbeitet sind, **dann** endet die Lerneinheit ohne Wiederholung. |
 
 ### US-11 Spätere Wiederholung (Z4.2)
@@ -136,7 +137,7 @@ Als Lernender möchte ich, dass falsch beantwortete Wörter in der nächsten Ler
 
 | ID | Akzeptanzkriterium |
 |---|---|
-| AK-11.1 | **Gegeben** ich habe „das Haus“ in der letzten Lerneinheit zum Thema „Reisen“ falsch beantwortet, **wenn** ich eine neue Lerneinheit zu „Reisen“ starte, **dann** werden die zuletzt falsch beantworteten Wörter, darunter „das Haus“, vor allen anderen Wörtern abgefragt. |
+| AK-11.1 | **Gegeben** ich habe "das Haus" in der letzten Lerneinheit zum Thema "Reisen" falsch beantwortet, **wenn** ich eine neue Lerneinheit zu "Reisen" starte, **dann** werden die zuletzt falsch beantworteten Wörter, darunter "das Haus", vor allen anderen Wörtern abgefragt. |
 
 ### US-12 Gelernte Wörter seltener abfragen (Z4)
 Als Lernender möchte ich, dass gelernte Wörter seltener abgefragt werden, um meine Zeit auf Wörter zu konzentrieren, die ich noch nicht beherrsche.
@@ -158,13 +159,13 @@ Als Lernender möchte ich je Thema sehen, wie viele Wörter ich gelernt habe und
 
 | ID | Akzeptanzkriterium |
 |---|---|
-| AK-13.1 | **Gegeben** das Thema „Reisen“ hat 15 Wörter, davon 6 gelernt, **wenn** ich den Lernfortschritt aufrufe, **dann** zeigt das System „6 von 15 Wörtern gelernt“. |
-| AK-13.2 | **Gegeben** ich habe im Thema „Reisen“ bisher 20 Antworten gegeben, davon 15 richtig, **wenn** ich den Lernfortschritt aufrufe, **dann** zeigt das System „75 % richtig“. |
+| AK-13.1 | **Gegeben** das Thema "Reisen" hat 15 Wörter, davon 6 gelernt, **wenn** ich den Lernfortschritt aufrufe, **dann** zeigt das System "6 von 15 Wörtern gelernt". |
+| AK-13.2 | **Gegeben** ich habe im Thema "Reisen" bisher 20 Antworten gegeben, davon 15 richtig, **wenn** ich den Lernfortschritt aufrufe, **dann** zeigt das System "75 % richtig". |
 
 ### US-14 Ergebnis der Lerneinheit anzeigen (Z3.2)
 Als Lernender möchte ich nach jeder Lerneinheit sehen, wie viele Aufgaben ich richtig beantwortet habe, um meinen Lernerfolg sofort einzuschätzen.
 
 | ID | Akzeptanzkriterium |
 |---|---|
-| AK-14.1 | **Gegeben** ich habe in einer Lerneinheit 7 der 10 Aufgaben richtig beantwortet, **wenn** die Lerneinheit endet, **dann** zeigt das System „7 von 10 richtig“. |
-| AK-14.2 | **Gegeben** ich habe 7 der 10 Aufgaben richtig beantwortet und am Ende ein Wort bei der Wiederholung richtig beantwortet, **wenn** die Lerneinheit endet, **dann** zeigt das System weiterhin „7 von 10 richtig“ (Wiederholungen zählen nicht zum Ergebnis). |
+| AK-14.1 | **Gegeben** ich habe in einer Lerneinheit 7 der 10 Aufgaben richtig beantwortet, **wenn** die Lerneinheit endet, **dann** zeigt das System "7 von 10 richtig". |
+| AK-14.2 | **Gegeben** ich habe 7 der 10 Aufgaben richtig beantwortet und am Ende ein Wort bei der Wiederholung richtig beantwortet, **wenn** die Lerneinheit endet, **dann** zeigt das System weiterhin "7 von 10 richtig" (Wiederholungen zählen nicht zum Ergebnis). |

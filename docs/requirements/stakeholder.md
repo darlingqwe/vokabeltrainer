@@ -32,8 +32,8 @@ Es gibt nur eine Nutzerrolle: **Lernender**. Alle Nutzer sind gleichberechtigt. 
 
 | Technik | Quelle | Ergebnis |
 |---|---|---|
-| Nutzung der eigenen Erfahrung | Entwickler, der selbst Englisch und Deutsch lernt (gehört zur Zielgruppe SH-01) | Problem „stures Pauken“ und fehlender Slang. Wunsch nach Wiederholung von Fehlern und sichtbarem Fortschritt |
-| Analyse bestehender Systeme | Q-02 (z. B. Duolingo) | Aufgabentypen „Übersetzung eintippen“ und „aus Vorschlägen wählen“. Anzeige des Lernfortschritts |
+| Nutzung der eigenen Erfahrung | Entwickler, der selbst Englisch und Deutsch lernt (gehört zur Zielgruppe SH-01) | Problem "stures Pauken" und fehlender Slang. Wunsch nach Wiederholung von Fehlern und sichtbarem Fortschritt |
+| Analyse bestehender Systeme | Q-02 (z. B. Duolingo) | Aufgabentypen "Übersetzung eintippen" und "aus Vorschlägen wählen". Anzeige des Lernfortschritts |
 | Analyse bestehender Dokumentation | Q-01 (z. B. multitran.com) | Quelle für Wörter, Phrasen und Slang der vorbereiteten Themen |
 
 Interviews, Workshops und Beobachtungen wurden nicht durchgeführt, da es sich um ein Einzelprojekt mit kurzer Bearbeitungszeit handelt und der Entwickler selbst zur Zielgruppe gehört. Dadurch kann implizites Wissen anderer Lernender fehlen (vgl. Folie 49); dies ist ein bekanntes Risiko.

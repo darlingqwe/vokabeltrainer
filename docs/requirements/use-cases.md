@@ -22,10 +22,10 @@
 | **Name / ID** | Profil anlegen / UC-01 |
 | **Beschreibung** | Der Lernende legt ein neues lokales Profil an. |
 | **Akteure** | Lernender |
-| **Auslöser** | Der Lernende wählt im Startmenü „Neues Profil“. |
+| **Auslöser** | Der Lernende wählt im Startmenü "Neues Profil". |
 | **Vorbedingungen** | Das Programm ist gestartet. |
 | **Nachbedingungen** | Das neue Profil ist gespeichert und erscheint in der Profilliste. |
-| **Szenario** | 1. Der Lernende wählt „Neues Profil“. 2. Das System fragt nach einem Namen. 3. Der Lernende gibt einen Namen ein. 4. Das System prüft den Namen. 5. Das System speichert das Profil und zeigt die Profilliste. |
+| **Szenario** | 1. Der Lernende wählt "Neues Profil". 2. Das System fragt nach einem Namen. 3. Der Lernende gibt einen Namen ein. 4. Das System prüft den Namen. 5. Das System speichert das Profil und zeigt die Profilliste. |
 | **Alternativen** | 4a. Der Name ist leer oder existiert bereits: Das System zeigt eine Meldung und kehrt zu Schritt 2 zurück. |
 | **Priorität / Häufigkeit** | siehe Priorisierung / niedrig (einmal je Nutzer) |
 | **User Stories** | US-01 |
@@ -41,7 +41,7 @@
 | **Vorbedingungen** | Mindestens ein Profil existiert. |
 | **Nachbedingungen** | Das gewählte Profil ist aktiv; sein gespeicherter Lernfortschritt wird verwendet. |
 | **Szenario** | 1. Das System zeigt die nummerierte Profilliste. 2. Der Lernende gibt die Nummer seines Profils ein. 3. Das System lädt den Lernfortschritt des Profils und zeigt das Hauptmenü. |
-| **Alternativen** | 1a. Es existiert noch kein Profil: Das System startet UC-01 „Profil anlegen“. 2a. Die Eingabe ist keine gültige Nummer: Das System zeigt eine Meldung und kehrt zu Schritt 1 zurück. |
+| **Alternativen** | 1a. Es existiert noch kein Profil: Das System startet UC-01 "Profil anlegen". 2a. Die Eingabe ist keine gültige Nummer: Das System zeigt eine Meldung und kehrt zu Schritt 1 zurück. |
 | **Priorität / Häufigkeit** | siehe Priorisierung / hoch (bei jedem Start) |
 | **User Stories** | US-02 |
 
@@ -67,13 +67,13 @@
 | **Name / ID** | Lerneinheit durchführen / UC-04 |
 | **Beschreibung** | Der Lernende bearbeitet eine Lerneinheit mit 10 Aufgaben in wechselnden Aufgabentypen. |
 | **Akteure** | Lernender |
-| **Auslöser** | Der Lernende wählt im Hauptmenü „Lernen“. |
+| **Auslöser** | Der Lernende wählt im Hauptmenü "Lernen". |
 | **Vorbedingungen** | Ein Profil ist aktiv. |
 | **Nachbedingungen** | Der Lernstand jedes abgefragten Wortes (richtig/falsch, gelernt) ist im Profil gespeichert. |
 | **Includes** | UC-03 Lernrichtung und Thema wählen |
-| **Extensions** | Erweiterungspunkt „Ende der Lerneinheit“: UC-05 Fehler sofort wiederholen |
-| **Szenario** | 1. Der Lernende wählt „Lernen“. 2. Lernrichtung und Thema wählen (UC-03). 3. Das System stellt 10 Wörter zusammen: zuerst die zuletzt falsch beantworteten, dann nicht gelernte; gelernte nur, wenn nicht genug andere vorhanden sind. 4. Das System zeigt die nächste Aufgabe in einem der drei Aufgabentypen; Slang-Ausdrücke sind mit „[Slang]“ gekennzeichnet. 5. Der Lernende gibt seine Antwort ein. 6. Das System prüft die Antwort, meldet „richtig“ und aktualisiert den Lernstand. 7. Die Schritte 4–6 wiederholen sich, bis 10 Aufgaben bearbeitet sind. 8. **Erweiterungspunkt „Ende der Lerneinheit“.** 9. Das System zeigt das Ergebnis der Lerneinheit („X von 10 richtig“), speichert den Lernstand und kehrt zum Hauptmenü zurück. |
-| **Alternativen** | 6a. Die Antwort ist falsch: Das System meldet „falsch“, zeigt die richtige Lösung, merkt das Wort für die Wiederholung vor und fährt mit Schritt 7 fort. |
+| **Extensions** | Erweiterungspunkt "Ende der Lerneinheit": UC-05 Fehler sofort wiederholen |
+| **Szenario** | 1. Der Lernende wählt "Lernen". 2. Lernrichtung und Thema wählen (UC-03). 3. Das System stellt 10 Wörter zusammen: zuerst die zuletzt falsch beantworteten, dann nicht gelernte; gelernte nur, wenn nicht genug andere vorhanden sind. 4. Das System zeigt die nächste Aufgabe in einem der drei Aufgabentypen; Slang-Ausdrücke sind mit "[Slang]" gekennzeichnet. 5. Der Lernende gibt seine Antwort ein. 6. Das System prüft die Antwort, meldet "richtig" und aktualisiert den Lernstand. 7. Die Schritte 4–6 wiederholen sich, bis 10 Aufgaben bearbeitet sind. 8. **Erweiterungspunkt "Ende der Lerneinheit".** 9. Das System zeigt das Ergebnis der Lerneinheit ("X von 10 richtig"), speichert den Lernstand und kehrt zum Hauptmenü zurück. |
+| **Alternativen** | 6a. Die Antwort ist falsch: Das System meldet "falsch", zeigt die richtige Lösung, merkt das Wort für die Wiederholung vor und fährt mit Schritt 7 fort. |
 | **Priorität / Häufigkeit** | siehe Priorisierung / hoch |
 | **User Stories** | US-05, US-06, US-07, US-08, US-09, US-11, US-12, US-14 |
 
@@ -84,7 +84,7 @@
 | **Name / ID** | Fehler sofort wiederholen / UC-05 |
 | **Beschreibung** | Am Ende einer Lerneinheit werden die darin falsch beantworteten Wörter noch einmal abgefragt. Erweitert UC-04. |
 | **Akteure** | Lernender |
-| **Auslöser** | Erweiterungspunkt „Ende der Lerneinheit“ in UC-04 ist erreicht. |
+| **Auslöser** | Erweiterungspunkt "Ende der Lerneinheit" in UC-04 ist erreicht. |
 | **Vorbedingungen** | In der laufenden Lerneinheit wurde mindestens ein Wort falsch beantwortet. |
 | **Nachbedingungen** | Jedes falsch beantwortete Wort wurde einmal wiederholt; der Lernstand ist aktualisiert. |
 | **Szenario** | 1. Das System zeigt das nächste falsch beantwortete Wort als Aufgabe. 2. Der Lernende gibt seine Antwort ein. 3. Das System prüft die Antwort, zeigt das Ergebnis und aktualisiert den Lernstand. 4. Die Schritte 1–3 wiederholen sich für alle falsch beantworteten Wörter. 5. Rückkehr zu UC-04, Schritt 9. |
@@ -99,17 +99,17 @@
 | **Name / ID** | Lernfortschritt anzeigen / UC-06 |
 | **Beschreibung** | Der Lernende sieht für ein Thema, wie viele Wörter er gelernt hat und wie viel Prozent seiner Antworten richtig waren. |
 | **Akteure** | Lernender |
-| **Auslöser** | Der Lernende wählt im Hauptmenü „Lernfortschritt“. |
+| **Auslöser** | Der Lernende wählt im Hauptmenü "Lernfortschritt". |
 | **Vorbedingungen** | Ein Profil ist aktiv. |
 | **Nachbedingungen** | Keine Daten wurden verändert. |
 | **Includes** | UC-03 Lernrichtung und Thema wählen |
-| **Szenario** | 1. Der Lernende wählt „Lernfortschritt“. 2. Lernrichtung und Thema wählen (UC-03). 3. Das System zeigt „X von Y Wörtern gelernt“ und „Z % richtig“. |
-| **Alternativen** | 3a. Im Thema wurde noch keine Antwort gegeben: Das System zeigt „0 von Y Wörtern gelernt“ und „noch keine Antworten“. |
+| **Szenario** | 1. Der Lernende wählt "Lernfortschritt". 2. Lernrichtung und Thema wählen (UC-03). 3. Das System zeigt "X von Y Wörtern gelernt" und "Z % richtig". |
+| **Alternativen** | 3a. Im Thema wurde noch keine Antwort gegeben: Das System zeigt "0 von Y Wörtern gelernt" und "noch keine Antworten". |
 | **Priorität / Häufigkeit** | siehe Priorisierung / mittel |
 | **User Stories** | US-13 |
 
 
-## 3. Aktivitätsdiagramm zu UC-04 „Lerneinheit durchführen“
+## 3. Aktivitätsdiagramm zu UC-04 "Lerneinheit durchführen"
 
 ![Aktivitätsdiagramm UC-04](aktivitaetsdiagramm-uc04.png)
 
