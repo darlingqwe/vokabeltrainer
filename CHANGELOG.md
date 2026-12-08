@@ -2,6 +2,15 @@
 
 Alle wesentlichen Änderungen am Projekt werden in dieser Datei dokumentiert. Jede Version entspricht einem Meilenstein.
 
+## [v0.2] – 2026-12-08 – Architektur
+
+### Hinzugefügt
+- Architekturstil (Schichtenarchitektur) mit Begründung und betrachteten Alternativen (`docs/architecture/architektur.md`)
+- Komponentendiagramm mit Schnittstellen
+- Architecture Decision Records ADR-01 bis ADR-04 (`docs/architecture/adr/`)
+- Zuordnung der Architekturentscheidungen zu den nicht-funktionalen Anforderungen
+
+
 ## [v0.1] - 2026-12-04 - Anforderungen
 
 ### Hinzugefügt
