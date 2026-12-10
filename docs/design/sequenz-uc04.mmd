@@ -1,0 +1,42 @@
+sequenceDiagram
+    title sd UC-04 Lerneinheit durchführen
+    actor L as :Lernender
+    participant UI as :KonsolenUI
+    participant LE as :Lerneinheit
+    participant WS as :IWortschatz
+    participant LS as :ILernstandSpeicher
+    participant A as :Aufgabe
+    participant ST as :Lernstand
+
+    L->>UI: "Lernen" wählen
+    Note over L,LE: UC-03 Lernrichtung und Thema wählen (include)
+    UI->>LE: starten(profil, richtung, thema)
+    LE->>WS: woerter(sprachpaar, thema)
+    WS-->>LE: woerter
+    LE->>LS: lade_lernstand(profil, richtung)
+    LS-->>LE: lernstand
+    LE->>LE: woerter_auswaehlen(woerter)
+    LE->>LE: aufgaben_erzeugen(auswahl)
+    LE-->>UI: 
+    loop bis 10 Aufgaben und alle Wiederholungen bearbeitet
+        UI->>LE: naechste_aufgabe()
+        LE-->>UI: aufgabe
+        UI->>L: Frage anzeigen (ggf. mit "[Slang]")
+        L->>UI: Antwort eingeben
+        UI->>LE: beantworten(aufgabe, antwort)
+        LE->>A: pruefen(antwort)
+        A-->>LE: richtig
+        LE->>ST: verbuchen(wort_id, richtig)
+        alt richtig
+            LE-->>UI: true
+            UI->>L: "richtig"
+        else falsch
+            LE->>LE: Wort für Wiederholung vormerken
+            LE-->>UI: false
+            UI->>L: "falsch" und Lösung anzeigen
+        end
+    end
+    UI->>LE: ergebnis()
+    LE->>LS: speichere_lernstand(lernstand)
+    LE-->>UI: richtige
+    UI->>L: "X von 10 richtig"

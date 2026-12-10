@@ -1,0 +1,65 @@
+classDiagram
+    direction TB
+    class Lerneinheit
+    class Aufgabe {
+        <<abstract>>
+        +typ: Aufgabentyp
+        +wort: Wort
+        +frage: str
+        +loesung: str
+        +pruefen(antwort: str)* bool
+    }
+    class Eintippaufgabe {
+        +pruefen(antwort: str) bool
+    }
+    class Auswahlaufgabe {
+        +vorschlaege: list~str~
+        +pruefen(antwort: str) bool
+    }
+    class Aufgabentyp {
+        <<enumeration>>
+        EINTIPPEN
+        AUSWAHL
+        GEGENRICHTUNG
+    }
+    class Lernstand {
+        +profil: Profil
+        +richtung: Lernrichtung
+        -status: dict~str, WortStatus~
+        +status_von(wort_id: str) WortStatus
+        +verbuchen(wort_id: str, richtig: bool) None
+    }
+    class WortStatus {
+        +richtig_in_folge: int
+        +zuletzt_falsch: bool
+        +antworten: int
+        +richtige: int
+        +ist_gelernt() bool
+    }
+    class Profil {
+        +name: str
+    }
+    class Wort {
+        +id: str
+        +fremd: str
+        +deutsch: str
+        +slang: bool
+    }
+    class Lernrichtung {
+        <<enumeration>>
+        EN_DE
+        DE_EN
+        RU_DE
+        DE_RU
+        +sprachpaar() str
+        +deutsch_ist_ziel() bool
+    }
+    Lerneinheit o-- "0..20" Aufgabe : aufgaben
+    Lerneinheit --> "0..1" Lernstand
+    Aufgabe <|-- Eintippaufgabe
+    Aufgabe <|-- Auswahlaufgabe
+    Aufgabe --> "1" Wort
+    Aufgabe --> "1" Aufgabentyp
+    Lernstand --> "1" Profil
+    Lernstand --> "1" Lernrichtung
+    Lernstand *-- "0..*" WortStatus

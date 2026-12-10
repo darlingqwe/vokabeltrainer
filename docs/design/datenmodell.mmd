@@ -1,0 +1,37 @@
+erDiagram
+    SPRACHPAAR ||--|{ THEMA : enthaelt
+    THEMA ||--|{ WORT : enthaelt
+    PROFIL ||--o{ LERNSTAND : hat
+    LERNSTAND }o--|| LERNRICHTUNG : gilt_fuer
+    LERNSTAND ||--o{ WORTSTATUS : enthaelt
+    WORTSTATUS }o--|| WORT : bezieht_sich_auf
+    SPRACHPAAR {
+        string name PK "z. B. englisch-deutsch"
+    }
+    THEMA {
+        string name PK "z. B. Reisen"
+        string sprachpaar FK
+    }
+    WORT {
+        string id PK "z. B. reisen-01"
+        string fremd "z. B. house"
+        string deutsch "mit Artikel, z. B. das Haus"
+        bool slang
+    }
+    PROFIL {
+        string name PK "eindeutig ohne Gross-/Kleinschreibung"
+    }
+    LERNRICHTUNG {
+        string code PK "EN_DE, DE_EN, RU_DE, DE_RU"
+    }
+    LERNSTAND {
+        string profil FK
+        string richtung FK
+    }
+    WORTSTATUS {
+        string wort_id FK
+        int richtig_in_folge "ab 3 gelernt"
+        bool zuletzt_falsch
+        int antworten
+        int richtige
+    }

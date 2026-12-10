@@ -1,0 +1,83 @@
+classDiagram
+    direction TB
+    class KonsolenUI {
+        -profilverwaltung: Profilverwaltung
+        -lerneinheit: Lerneinheit
+        -lernfortschritt: Lernfortschritt
+        -profil: Profil
+        +starten() None
+        -profil_waehlen() Profil
+        -lernen() None
+        -fortschritt_zeigen() None
+        -nummer_eingeben(text: str, anzahl: int) int
+    }
+    class Profilverwaltung {
+        -speicher: IProfilSpeicher
+        +profile() list~Profil~
+        +anlegen(name: str) Profil
+    }
+    class Lerneinheit {
+        -wortschatz: IWortschatz
+        -speicher: ILernstandSpeicher
+        -lernstand: Lernstand
+        -aufgaben: list~Aufgabe~
+        -falsch_beantwortet: list~Wort~
+        -richtige: int
+        +themen(richtung: Lernrichtung) list~str~
+        +starten(profil: Profil, richtung: Lernrichtung, thema: str) None
+        +naechste_aufgabe() Aufgabe
+        +beantworten(aufgabe: Aufgabe, antwort: str) bool
+        +ergebnis() int
+        -woerter_auswaehlen(woerter: list~Wort~) list~Wort~
+        -aufgaben_erzeugen(woerter: list~Wort~) list~Aufgabe~
+    }
+    class Lernfortschritt {
+        -wortschatz: IWortschatz
+        -speicher: ILernstandSpeicher
+        +berechnen(profil: Profil, richtung: Lernrichtung, thema: str) Fortschritt
+    }
+    class Fortschritt {
+        +gelernt: int
+        +gesamt: int
+        +prozent_richtig: int | None
+    }
+    class IProfilSpeicher {
+        <<interface>>
+        +lade_profile()* list~Profil~
+        +speichere_profil(profil: Profil)* None
+    }
+    class ILernstandSpeicher {
+        <<interface>>
+        +lade_lernstand(profil: Profil, richtung: Lernrichtung)* Lernstand
+        +speichere_lernstand(lernstand: Lernstand)* None
+    }
+    class IWortschatz {
+        <<interface>>
+        +themen(sprachpaar: str)* list~str~
+        +woerter(sprachpaar: str, thema: str)* list~Wort~
+    }
+    class JsonProfilSpeicher {
+        -ordner: Path
+        +lade_profile() list~Profil~
+        +speichere_profil(profil: Profil) None
+        +lade_lernstand(profil: Profil, richtung: Lernrichtung) Lernstand
+        +speichere_lernstand(lernstand: Lernstand) None
+        -schreibe_atomar(pfad: Path, daten: dict) None
+    }
+    class JsonWortschatz {
+        -ordner: Path
+        +themen(sprachpaar: str) list~str~
+        +woerter(sprachpaar: str, thema: str) list~Wort~
+    }
+    KonsolenUI --> "1" Profilverwaltung
+    KonsolenUI --> "1" Lerneinheit
+    KonsolenUI --> "1" Lernfortschritt
+    Profilverwaltung --> "1" IProfilSpeicher
+    Lerneinheit --> "1" IWortschatz
+    Lerneinheit --> "1" ILernstandSpeicher
+    Lernfortschritt --> "1" IWortschatz
+    Lernfortschritt --> "1" ILernstandSpeicher
+    IProfilSpeicher <|.. JsonProfilSpeicher
+    ILernstandSpeicher <|.. JsonProfilSpeicher
+    IWortschatz <|.. JsonWortschatz
+    Lernfortschritt ..> Fortschritt : erzeugt

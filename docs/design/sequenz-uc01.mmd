@@ -1,0 +1,26 @@
+sequenceDiagram
+    title sd UC-01 Profil anlegen
+    actor L as :Lernender
+    participant UI as :KonsolenUI
+    participant PV as :Profilverwaltung
+    participant PS as :IProfilSpeicher
+
+    L->>UI: "Neues Profil" wählen
+    loop bis ein gültiger Name eingegeben wurde
+        UI->>L: nach Namen fragen
+        L->>UI: Name eingeben
+        UI->>PV: anlegen(name)
+        PV->>PS: lade_profile()
+        PS-->>PV: profile
+        alt Name leer
+            PV-->>UI: Fehler "Name darf nicht leer sein"
+            UI->>L: Fehlermeldung anzeigen
+        else Name existiert bereits (ohne Groß-/Kleinschreibung)
+            PV-->>UI: Fehler "Profil existiert bereits"
+            UI->>L: Fehlermeldung anzeigen
+        else Name gültig
+            PV->>PS: speichere_profil(profil)
+            PV-->>UI: profil
+            UI->>L: Profilliste anzeigen
+        end
+    end
