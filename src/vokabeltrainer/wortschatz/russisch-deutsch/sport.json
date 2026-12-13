@@ -1,0 +1,89 @@
+{
+  "thema": "Sport",
+  "woerter": [
+    {
+      "id": "sport-01",
+      "fremd": "мяч",
+      "deutsch": "der Ball",
+      "slang": false
+    },
+    {
+      "id": "sport-02",
+      "fremd": "команда",
+      "deutsch": "die Mannschaft",
+      "slang": false
+    },
+    {
+      "id": "sport-03",
+      "fremd": "игра",
+      "deutsch": "das Spiel",
+      "slang": false
+    },
+    {
+      "id": "sport-04",
+      "fremd": "гол",
+      "deutsch": "das Tor",
+      "slang": false
+    },
+    {
+      "id": "sport-05",
+      "fremd": "бегать",
+      "deutsch": "laufen",
+      "slang": false
+    },
+    {
+      "id": "sport-06",
+      "fremd": "плавать",
+      "deutsch": "schwimmen",
+      "slang": false
+    },
+    {
+      "id": "sport-07",
+      "fremd": "судья",
+      "deutsch": "der Schiedsrichter",
+      "slang": false
+    },
+    {
+      "id": "sport-08",
+      "fremd": "тренер",
+      "deutsch": "der Trainer",
+      "slang": false
+    },
+    {
+      "id": "sport-09",
+      "fremd": "победа",
+      "deutsch": "der Sieg",
+      "slang": false
+    },
+    {
+      "id": "sport-10",
+      "fremd": "стадион",
+      "deutsch": "das Stadion",
+      "slang": false
+    },
+    {
+      "id": "sport-11",
+      "fremd": "велосипед",
+      "deutsch": "das Fahrrad",
+      "slang": false
+    },
+    {
+      "id": "sport-12",
+      "fremd": "тренировка",
+      "deutsch": "das Training",
+      "slang": false
+    },
+    {
+      "id": "sport-13",
+      "fremd": "качаться",
+      "deutsch": "pumpen",
+      "slang": true
+    },
+    {
+      "id": "sport-14",
+      "fremd": "выдохнуться",
+      "deutsch": "platt sein",
+      "slang": true
+    }
+  ]
+}

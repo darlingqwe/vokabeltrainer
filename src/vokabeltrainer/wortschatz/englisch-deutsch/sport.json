@@ -1,0 +1,89 @@
+{
+  "thema": "Sport",
+  "woerter": [
+    {
+      "id": "sport-01",
+      "fremd": "ball",
+      "deutsch": "der Ball",
+      "slang": false
+    },
+    {
+      "id": "sport-02",
+      "fremd": "team",
+      "deutsch": "die Mannschaft",
+      "slang": false
+    },
+    {
+      "id": "sport-03",
+      "fremd": "game",
+      "deutsch": "das Spiel",
+      "slang": false
+    },
+    {
+      "id": "sport-04",
+      "fremd": "goal",
+      "deutsch": "das Tor",
+      "slang": false
+    },
+    {
+      "id": "sport-05",
+      "fremd": "run",
+      "deutsch": "laufen",
+      "slang": false
+    },
+    {
+      "id": "sport-06",
+      "fremd": "swim",
+      "deutsch": "schwimmen",
+      "slang": false
+    },
+    {
+      "id": "sport-07",
+      "fremd": "referee",
+      "deutsch": "der Schiedsrichter",
+      "slang": false
+    },
+    {
+      "id": "sport-08",
+      "fremd": "coach",
+      "deutsch": "der Trainer",
+      "slang": false
+    },
+    {
+      "id": "sport-09",
+      "fremd": "victory",
+      "deutsch": "der Sieg",
+      "slang": false
+    },
+    {
+      "id": "sport-10",
+      "fremd": "stadium",
+      "deutsch": "das Stadion",
+      "slang": false
+    },
+    {
+      "id": "sport-11",
+      "fremd": "bicycle",
+      "deutsch": "das Fahrrad",
+      "slang": false
+    },
+    {
+      "id": "sport-12",
+      "fremd": "training",
+      "deutsch": "das Training",
+      "slang": false
+    },
+    {
+      "id": "sport-13",
+      "fremd": "pump iron",
+      "deutsch": "pumpen",
+      "slang": true
+    },
+    {
+      "id": "sport-14",
+      "fremd": "be wiped out",
+      "deutsch": "platt sein",
+      "slang": true
+    }
+  ]
+}

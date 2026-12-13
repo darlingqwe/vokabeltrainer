@@ -1,0 +1,89 @@
+{
+  "thema": "Schule",
+  "woerter": [
+    {
+      "id": "schule-01",
+      "fremd": "school",
+      "deutsch": "die Schule",
+      "slang": false
+    },
+    {
+      "id": "schule-02",
+      "fremd": "teacher",
+      "deutsch": "der Lehrer",
+      "slang": false
+    },
+    {
+      "id": "schule-03",
+      "fremd": "pupil",
+      "deutsch": "der Schüler",
+      "slang": false
+    },
+    {
+      "id": "schule-04",
+      "fremd": "book",
+      "deutsch": "das Buch",
+      "slang": false
+    },
+    {
+      "id": "schule-05",
+      "fremd": "pencil",
+      "deutsch": "der Bleistift",
+      "slang": false
+    },
+    {
+      "id": "schule-06",
+      "fremd": "homework",
+      "deutsch": "die Hausaufgabe",
+      "slang": false
+    },
+    {
+      "id": "schule-07",
+      "fremd": "exam",
+      "deutsch": "die Prüfung",
+      "slang": false
+    },
+    {
+      "id": "schule-08",
+      "fremd": "classroom",
+      "deutsch": "das Klassenzimmer",
+      "slang": false
+    },
+    {
+      "id": "schule-09",
+      "fremd": "blackboard",
+      "deutsch": "die Tafel",
+      "slang": false
+    },
+    {
+      "id": "schule-10",
+      "fremd": "learn",
+      "deutsch": "lernen",
+      "slang": false
+    },
+    {
+      "id": "schule-11",
+      "fremd": "break",
+      "deutsch": "die Pause",
+      "slang": false
+    },
+    {
+      "id": "schule-12",
+      "fremd": "grade",
+      "deutsch": "die Note",
+      "slang": false
+    },
+    {
+      "id": "schule-13",
+      "fremd": "cram",
+      "deutsch": "büffeln",
+      "slang": true
+    },
+    {
+      "id": "schule-14",
+      "fremd": "skip class",
+      "deutsch": "schwänzen",
+      "slang": true
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "thema": "Alltag",
+  "woerter": [
+    {
+      "id": "alltag-01",
+      "fremd": "house",
+      "deutsch": "das Haus",
+      "slang": false
+    },
+    {
+      "id": "alltag-02",
+      "fremd": "kitchen",
+      "deutsch": "die Küche",
+      "slang": false
+    },
+    {
+      "id": "alltag-03",
+      "fremd": "bed",
+      "deutsch": "das Bett",
+      "slang": false
+    },
+    {
+      "id": "alltag-04",
+      "fremd": "key",
+      "deutsch": "der Schlüssel",
+      "slang": false
+    },
+    {
+      "id": "alltag-05",
+      "fremd": "sleep",
+      "deutsch": "schlafen",
+      "slang": false
+    },
+    {
+      "id": "alltag-06",
+      "fremd": "wake up",
+      "deutsch": "aufwachen",
+      "slang": false
+    },
+    {
+      "id": "alltag-07",
+      "fremd": "shower",
+      "deutsch": "die Dusche",
+      "slang": false
+    },
+    {
+      "id": "alltag-08",
+      "fremd": "work",
+      "deutsch": "die Arbeit",
+      "slang": false
+    },
+    {
+      "id": "alltag-09",
+      "fremd": "bus",
+      "deutsch": "der Bus",
+      "slang": false
+    },
+    {
+      "id": "alltag-10",
+      "fremd": "money",
+      "deutsch": "das Geld",
+      "slang": false
+    },
+    {
+      "id": "alltag-11",
+      "fremd": "friend",
+      "deutsch": "der Freund",
+      "slang": false
+    },
+    {
+      "id": "alltag-12",
+      "fremd": "weekend",
+      "deutsch": "das Wochenende",
+      "slang": false
+    },
+    {
+      "id": "alltag-13",
+      "fremd": "chill",
+      "deutsch": "chillen",
+      "slang": true
+    },
+    {
+      "id": "alltag-14",
+      "fremd": "hang out",
+      "deutsch": "abhängen",
+      "slang": true
+    }
+  ]
+}

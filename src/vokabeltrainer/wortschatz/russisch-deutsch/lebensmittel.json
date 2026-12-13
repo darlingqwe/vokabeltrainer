@@ -1,0 +1,89 @@
+{
+  "thema": "Lebensmittel",
+  "woerter": [
+    {
+      "id": "lebensmittel-01",
+      "fremd": "хлеб",
+      "deutsch": "das Brot",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-02",
+      "fremd": "молоко",
+      "deutsch": "die Milch",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-03",
+      "fremd": "сыр",
+      "deutsch": "der Käse",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-04",
+      "fremd": "яйцо",
+      "deutsch": "das Ei",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-05",
+      "fremd": "яблоко",
+      "deutsch": "der Apfel",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-06",
+      "fremd": "вода",
+      "deutsch": "das Wasser",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-07",
+      "fremd": "мясо",
+      "deutsch": "das Fleisch",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-08",
+      "fremd": "картошка",
+      "deutsch": "die Kartoffel",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-09",
+      "fremd": "масло",
+      "deutsch": "die Butter",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-10",
+      "fremd": "сахар",
+      "deutsch": "der Zucker",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-11",
+      "fremd": "помидор",
+      "deutsch": "die Tomate",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-12",
+      "fremd": "рис",
+      "deutsch": "der Reis",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-13",
+      "fremd": "бухло",
+      "deutsch": "der Alk",
+      "slang": true
+    },
+    {
+      "id": "lebensmittel-14",
+      "fremd": "обожраться",
+      "deutsch": "sich vollfressen",
+      "slang": true
+    }
+  ]
+}
