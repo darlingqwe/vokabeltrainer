@@ -1,0 +1,89 @@
+{
+  "thema": "Restaurant",
+  "woerter": [
+    {
+      "id": "restaurant-01",
+      "fremd": "меню",
+      "deutsch": "die Speisekarte",
+      "slang": false
+    },
+    {
+      "id": "restaurant-02",
+      "fremd": "официант",
+      "deutsch": "der Kellner",
+      "slang": false
+    },
+    {
+      "id": "restaurant-03",
+      "fremd": "счёт",
+      "deutsch": "die Rechnung",
+      "slang": false
+    },
+    {
+      "id": "restaurant-04",
+      "fremd": "стол",
+      "deutsch": "der Tisch",
+      "slang": false
+    },
+    {
+      "id": "restaurant-05",
+      "fremd": "чаевые",
+      "deutsch": "das Trinkgeld",
+      "slang": false
+    },
+    {
+      "id": "restaurant-06",
+      "fremd": "стакан",
+      "deutsch": "das Glas",
+      "slang": false
+    },
+    {
+      "id": "restaurant-07",
+      "fremd": "тарелка",
+      "deutsch": "der Teller",
+      "slang": false
+    },
+    {
+      "id": "restaurant-08",
+      "fremd": "вилка",
+      "deutsch": "die Gabel",
+      "slang": false
+    },
+    {
+      "id": "restaurant-09",
+      "fremd": "нож",
+      "deutsch": "das Messer",
+      "slang": false
+    },
+    {
+      "id": "restaurant-10",
+      "fremd": "ложка",
+      "deutsch": "der Löffel",
+      "slang": false
+    },
+    {
+      "id": "restaurant-11",
+      "fremd": "десерт",
+      "deutsch": "die Nachspeise",
+      "slang": false
+    },
+    {
+      "id": "restaurant-12",
+      "fremd": "бронь",
+      "deutsch": "die Reservierung",
+      "slang": false
+    },
+    {
+      "id": "restaurant-13",
+      "fremd": "умирать с голоду",
+      "deutsch": "Kohldampf haben",
+      "slang": true
+    },
+    {
+      "id": "restaurant-14",
+      "fremd": "жрачка",
+      "deutsch": "das Futter",
+      "slang": true
+    }
+  ]
+}

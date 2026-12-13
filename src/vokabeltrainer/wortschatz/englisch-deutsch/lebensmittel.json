@@ -1,0 +1,89 @@
+{
+  "thema": "Lebensmittel",
+  "woerter": [
+    {
+      "id": "lebensmittel-01",
+      "fremd": "bread",
+      "deutsch": "das Brot",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-02",
+      "fremd": "milk",
+      "deutsch": "die Milch",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-03",
+      "fremd": "cheese",
+      "deutsch": "der Käse",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-04",
+      "fremd": "egg",
+      "deutsch": "das Ei",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-05",
+      "fremd": "apple",
+      "deutsch": "der Apfel",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-06",
+      "fremd": "water",
+      "deutsch": "das Wasser",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-07",
+      "fremd": "meat",
+      "deutsch": "das Fleisch",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-08",
+      "fremd": "potato",
+      "deutsch": "die Kartoffel",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-09",
+      "fremd": "butter",
+      "deutsch": "die Butter",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-10",
+      "fremd": "sugar",
+      "deutsch": "der Zucker",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-11",
+      "fremd": "tomato",
+      "deutsch": "die Tomate",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-12",
+      "fremd": "rice",
+      "deutsch": "der Reis",
+      "slang": false
+    },
+    {
+      "id": "lebensmittel-13",
+      "fremd": "booze",
+      "deutsch": "der Alk",
+      "slang": true
+    },
+    {
+      "id": "lebensmittel-14",
+      "fremd": "pig out",
+      "deutsch": "sich vollfressen",
+      "slang": true
+    }
+  ]
+}

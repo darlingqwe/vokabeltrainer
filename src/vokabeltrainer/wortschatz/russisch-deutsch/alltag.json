@@ -1,0 +1,89 @@
+{
+  "thema": "Alltag",
+  "woerter": [
+    {
+      "id": "alltag-01",
+      "fremd": "дом",
+      "deutsch": "das Haus",
+      "slang": false
+    },
+    {
+      "id": "alltag-02",
+      "fremd": "кухня",
+      "deutsch": "die Küche",
+      "slang": false
+    },
+    {
+      "id": "alltag-03",
+      "fremd": "кровать",
+      "deutsch": "das Bett",
+      "slang": false
+    },
+    {
+      "id": "alltag-04",
+      "fremd": "ключ",
+      "deutsch": "der Schlüssel",
+      "slang": false
+    },
+    {
+      "id": "alltag-05",
+      "fremd": "спать",
+      "deutsch": "schlafen",
+      "slang": false
+    },
+    {
+      "id": "alltag-06",
+      "fremd": "просыпаться",
+      "deutsch": "aufwachen",
+      "slang": false
+    },
+    {
+      "id": "alltag-07",
+      "fremd": "душ",
+      "deutsch": "die Dusche",
+      "slang": false
+    },
+    {
+      "id": "alltag-08",
+      "fremd": "работа",
+      "deutsch": "die Arbeit",
+      "slang": false
+    },
+    {
+      "id": "alltag-09",
+      "fremd": "автобус",
+      "deutsch": "der Bus",
+      "slang": false
+    },
+    {
+      "id": "alltag-10",
+      "fremd": "деньги",
+      "deutsch": "das Geld",
+      "slang": false
+    },
+    {
+      "id": "alltag-11",
+      "fremd": "друг",
+      "deutsch": "der Freund",
+      "slang": false
+    },
+    {
+      "id": "alltag-12",
+      "fremd": "выходные",
+      "deutsch": "das Wochenende",
+      "slang": false
+    },
+    {
+      "id": "alltag-13",
+      "fremd": "чилить",
+      "deutsch": "chillen",
+      "slang": true
+    },
+    {
+      "id": "alltag-14",
+      "fremd": "тусоваться",
+      "deutsch": "abhängen",
+      "slang": true
+    }
+  ]
+}

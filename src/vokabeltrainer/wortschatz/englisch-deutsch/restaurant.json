@@ -1,0 +1,89 @@
+{
+  "thema": "Restaurant",
+  "woerter": [
+    {
+      "id": "restaurant-01",
+      "fremd": "menu",
+      "deutsch": "die Speisekarte",
+      "slang": false
+    },
+    {
+      "id": "restaurant-02",
+      "fremd": "waiter",
+      "deutsch": "der Kellner",
+      "slang": false
+    },
+    {
+      "id": "restaurant-03",
+      "fremd": "bill",
+      "deutsch": "die Rechnung",
+      "slang": false
+    },
+    {
+      "id": "restaurant-04",
+      "fremd": "table",
+      "deutsch": "der Tisch",
+      "slang": false
+    },
+    {
+      "id": "restaurant-05",
+      "fremd": "tip",
+      "deutsch": "das Trinkgeld",
+      "slang": false
+    },
+    {
+      "id": "restaurant-06",
+      "fremd": "glass",
+      "deutsch": "das Glas",
+      "slang": false
+    },
+    {
+      "id": "restaurant-07",
+      "fremd": "plate",
+      "deutsch": "der Teller",
+      "slang": false
+    },
+    {
+      "id": "restaurant-08",
+      "fremd": "fork",
+      "deutsch": "die Gabel",
+      "slang": false
+    },
+    {
+      "id": "restaurant-09",
+      "fremd": "knife",
+      "deutsch": "das Messer",
+      "slang": false
+    },
+    {
+      "id": "restaurant-10",
+      "fremd": "spoon",
+      "deutsch": "der Löffel",
+      "slang": false
+    },
+    {
+      "id": "restaurant-11",
+      "fremd": "dessert",
+      "deutsch": "die Nachspeise",
+      "slang": false
+    },
+    {
+      "id": "restaurant-12",
+      "fremd": "reservation",
+      "deutsch": "die Reservierung",
+      "slang": false
+    },
+    {
+      "id": "restaurant-13",
+      "fremd": "be starving",
+      "deutsch": "Kohldampf haben",
+      "slang": true
+    },
+    {
+      "id": "restaurant-14",
+      "fremd": "grub",
+      "deutsch": "das Futter",
+      "slang": true
+    }
+  ]
+}
