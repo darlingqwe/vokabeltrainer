@@ -19,17 +19,23 @@ classDiagram
     class Lerneinheit {
         -wortschatz: IWortschatz
         -speicher: ILernstandSpeicher
+        -zufall: Random
         -lernstand: Lernstand
         -aufgaben: list~Aufgabe~
-        -falsch_beantwortet: list~Wort~
+        -wiederholungen: list~Aufgabe~
+        -falsch_beantwortet: list~Aufgabe~
+        -position: int
         -richtige: int
         +themen(richtung: Lernrichtung) list~str~
         +starten(profil: Profil, richtung: Lernrichtung, thema: str) None
-        +naechste_aufgabe() Aufgabe
+        +naechste_aufgabe() Aufgabe | None
         +beantworten(aufgabe: Aufgabe, antwort: str) bool
         +ergebnis() int
+        +anzahl_aufgaben() int
         -woerter_auswaehlen(woerter: list~Wort~) list~Wort~
-        -aufgaben_erzeugen(woerter: list~Wort~) list~Aufgabe~
+        -aufgabentypen(anzahl: int) list~Aufgabentyp~
+        -aufgaben_erzeugen(auswahl: list~Wort~, alle: list~Wort~, richtung: Lernrichtung) list~Aufgabe~
+        -vorschlaege(wort: Wort, alle: list~Wort~, richtung: Lernrichtung) list~str~
     }
     class Lernfortschritt {
         -wortschatz: IWortschatz
@@ -40,6 +46,9 @@ classDiagram
         +gelernt: int
         +gesamt: int
         +prozent_richtig: int | None
+    }
+    class ProfilError {
+        <<exception>>
     }
     class IProfilSpeicher {
         <<interface>>
@@ -73,11 +82,12 @@ classDiagram
     KonsolenUI --> "1" Lerneinheit
     KonsolenUI --> "1" Lernfortschritt
     Profilverwaltung --> "1" IProfilSpeicher
-    Lerneinheit --> "1" IWortschatz
+    Profilverwaltung ..> ProfilError : wirft
     Lerneinheit --> "1" ILernstandSpeicher
-    Lernfortschritt --> "1" IWortschatz
     Lernfortschritt --> "1" ILernstandSpeicher
+    Lerneinheit --> "1" IWortschatz
+    Lernfortschritt --> "1" IWortschatz
+    Lernfortschritt ..> Fortschritt : erzeugt
     IProfilSpeicher <|.. JsonProfilSpeicher
     ILernstandSpeicher <|.. JsonProfilSpeicher
     IWortschatz <|.. JsonWortschatz
-    Lernfortschritt ..> Fortschritt : erzeugt

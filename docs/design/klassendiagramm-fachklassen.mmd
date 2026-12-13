@@ -28,6 +28,7 @@ classDiagram
         -status: dict~str, WortStatus~
         +status_von(wort_id: str) WortStatus
         +verbuchen(wort_id: str, richtig: bool) None
+        +alle_status() dict~str, WortStatus~
     }
     class WortStatus {
         +richtig_in_folge: int
