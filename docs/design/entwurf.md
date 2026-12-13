@@ -33,7 +33,7 @@ Die Schnittstellen IProfilSpeicher, ILernstandSpeicher und IWortschatz liegen im
 | Klasse | Komponente | Verantwortung | Anforderungen |
 |---|---|---|---|
 | KonsolenUI | Konsolen-UI | Menüs, Eingaben, Ausgaben; einzige Klasse mit print und input | REQ-04, REQ-05, REQ-09, REQ-11, REQ-13, REQ-18, REQ-19, REQ-24, NFR-03, NFR-07, NFR-09 |
-| Profilverwaltung | Profilverwaltung | Profile auflisten und anlegen, Namen prüfen | REQ-01 – REQ-03, REQ-06 |
+| Profilverwaltung, ProfilError | Profilverwaltung | Profile auflisten und anlegen, Namen prüfen; ProfilError meldet ungültige Namen | REQ-01 – REQ-03, REQ-06 |
 | Lerneinheit | Lerneinheit | Wörter auswählen, Aufgaben erzeugen, Antworten auswerten, Fehler wiederholen, Ergebnis liefern | REQ-10, REQ-12, REQ-14, REQ-15, REQ-20, REQ-22, REQ-25, REQ-26, REQ-29, REQ-33 |
 | Aufgabe (abstrakt) | Lerneinheit | gemeinsame Daten einer Aufgabe (Frage, Lösung, Wort, Typ) | REQ-14, REQ-15 |
 | Eintippaufgabe | Lerneinheit | Prüfung einer eingetippten Antwort (normalisiert, mit Artikel); auch für Gegenrichtungsaufgaben | REQ-16, REQ-17, REQ-22 |
