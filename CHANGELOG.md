@@ -2,6 +2,30 @@
 
 Alle wesentlichen Änderungen am Projekt werden in dieser Datei dokumentiert. Jede Version entspricht einem Meilenstein.
 
+## [v0.9] - 2026-12-13 - Implementierung
+
+### Hinzugefügt
+- Projektgerüst mit Paketen nach den drei Schichten und `pyproject.toml` (#13)
+- Coding-Standard nach PEP 8 und PEP 257, geprüft mit Ruff (`docs/coding-standard.md`) (#13)
+- README mit Installation, Start und Bedienung (#13)
+- Fachklassen, Schnittstellen, JSON-Speicher und Wortschatz Englisch-Deutsch und Russisch-Deutsch mit je 5 Themen (#14)
+- Profilverwaltung, Lerneinheit mit zwei Aufgabentypen und Wiederholung, Lernfortschritt (#15)
+- Konsolen-UI und Programmstart (#16)
+- 41 Unit-Tests für Kernlogik und Datenzugriff (`tests/`)
+
+### Geändert
+- Klassendiagramme und `entwurf.md` an die Implementierung angepasst (#16)
+
+
+## [v0.3] – 2026-12-10 – Detailentwurf
+
+### Hinzugefügt
+- Klassendiagramm in zwei Teilen: Schichten und Schnittstellen, Fachklassen (`docs/design/entwurf.md`)
+- Sequenzdiagramme zu UC-04 "Lerneinheit durchführen" und UC-01 "Profil anlegen"
+- Datenmodell als ER-Diagramm mit JSON-Beispielen
+- Entwurfsprinzipien (SoC, Information Hiding, lose Kopplung, hohe Kohäsion, SOLID) und Entwurfsmuster (Facade, Strategy)
+
+
 ## [v0.2] – 2026-12-08 – Architektur
 
 ### Hinzugefügt
