@@ -1,6 +1,10 @@
+import os
 import random
+import subprocess
+import sys
 import unittest
 from collections import Counter
+from pathlib import Path
 
 from tests.fakes import PROFIL, RICHTUNG, FakeLernstandSpeicher, FakeWortschatz, beispielwoerter
 from vokabeltrainer.logik.aufgaben import Auswahlaufgabe
@@ -147,6 +151,33 @@ class TestLerneinheit(unittest.TestCase):
         aufgabe = None
         with self.assertRaises(RuntimeError):
             einheit.beantworten(aufgabe, "x")
+
+    def test_vorschlaege_mit_fester_saat_reproduzierbar(self):
+        """Fehler #22: gleiche Saat liefert in jedem Programmlauf die gleichen Vorschläge."""
+        code = (
+            "import random, tests\n"
+            "from tests.fakes import PROFIL, RICHTUNG, FakeLernstandSpeicher, FakeWortschatz,"
+            " beispielwoerter\n"
+            "from vokabeltrainer.logik.lerneinheit import Lerneinheit\n"
+            "e = Lerneinheit(FakeWortschatz(beispielwoerter()), FakeLernstandSpeicher(),"
+            " zufall=random.Random(1))\n"
+            "e.starten(PROFIL, RICHTUNG, 'Reisen')\n"
+            "while (a := e.naechste_aufgabe()) is not None:\n"
+            "    print(getattr(a, 'vorschlaege', None))\n"
+        )
+        projekt = Path(__file__).resolve().parent.parent
+        ausgaben = set()
+        for hash_saat in ("1", "2", "3"):
+            lauf = subprocess.run(
+                [sys.executable, "-c", code],
+                cwd=projekt,
+                env={**os.environ, "PYTHONHASHSEED": hash_saat},
+                capture_output=True,
+                text=True,
+                check=True,
+            )
+            ausgaben.add(lauf.stdout)
+        self.assertEqual(len(ausgaben), 1)
 
     @staticmethod
     def richtige_antwort(aufgabe):

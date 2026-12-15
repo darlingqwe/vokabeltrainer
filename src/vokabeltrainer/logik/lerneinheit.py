@@ -134,7 +134,11 @@ class Lerneinheit:
     def _vorschlaege(self, wort: Wort, alle: list[Wort], richtung: Lernrichtung) -> list[str]:
         """Liefert die Lösung und drei Übersetzungen anderer Wörter des Themas (REQ-20)."""
         loesung = self._seiten(wort, richtung)[1]
-        andere = list({self._seiten(w, richtung)[1] for w in alle if w.id != wort.id} - {loesung})
+        # sorted: eine Menge hat keine feste Reihenfolge, mit gleicher Saat sollen die
+        # Vorschläge in jedem Programmlauf gleich sein (Fehler #22).
+        andere = sorted(
+            {self._seiten(w, richtung)[1] for w in alle if w.id != wort.id} - {loesung}
+        )
         self._zufall.shuffle(andere)
         vorschlaege = [loesung] + andere[: ANZAHL_VORSCHLAEGE - 1]
         self._zufall.shuffle(vorschlaege)
