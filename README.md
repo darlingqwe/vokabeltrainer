@@ -27,6 +27,7 @@ Alle Menüs werden über die angezeigten Nummern bedient.
    - Slang-Ausdrücke sind mit `[Slang]` gekennzeichnet.
    - Falsch beantwortete Wörter werden am Ende der Lerneinheit wiederholt; danach erscheint das Ergebnis "X von 10 richtig".
 4. **Lernfortschritt:** Lernrichtung und Thema wählen; angezeigt werden die gelernten Wörter und der Anteil richtiger Antworten.
+5. **Beenden:** über den Menüpunkt `Beenden` oder jederzeit mit `Strg+C`. Die Antworten einer abgebrochenen Lerneinheit werden nicht gespeichert, der vorher gespeicherte Lernstand bleibt erhalten.
 
 ## Datenablage
 
@@ -57,7 +58,7 @@ src/vokabeltrainer/
   logik/           Profilverwaltung, Lerneinheit, Lernfortschritt, Fachklassen, Schnittstellen
   daten/           JSON-Speicher für Profile und Wortschatz
   wortschatz/      mitgelieferte Wortlisten
-tests/             Unit-Tests (unittest)
+tests/             Unit-, Integrations- und Systemtests (unittest)
 docs/              Anforderungen, Architektur, Entwurf, Tests
 ```
 
@@ -66,4 +67,9 @@ docs/              Anforderungen, Architektur, Entwurf, Tests
 - [Anforderungen](docs/requirements/)
 - [Architektur](docs/architecture/architektur.md)
 - [Detailentwurf](docs/design/entwurf.md)
+- [Tests](docs/testing/) (Testkonzept, Akzeptanztests, Testbericht)
+- [Traceability-Matrix](docs/traceability.md)
+- [Change Request und Impact-Analyse](docs/change-request.md)
+- [Reflexion](docs/reflexion.md)
+- [KI-Nutzung](docs/ki-nutzung.md)
 - [Changelog](CHANGELOG.md)

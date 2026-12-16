@@ -65,34 +65,33 @@ Die Profilverwaltung prüft den Namen (leer, bereits vorhanden ohne Berücksicht
 ### Ablage als JSON-Dateien (ADR-02, ADR-03)
 
 ```
-daten/
-  profile/
-    profil-1.json        ← ein Profil mit seinem Lernstand je Lernrichtung
-wortschatz/
+~/.vokabeltrainer/profile/     ← Datenordner im Benutzerverzeichnis
+  profil-1.json                ← ein Profil mit seinem Lernstand je Lernrichtung
+src/vokabeltrainer/wortschatz/ ← wird mit dem Programm ausgeliefert
   englisch-deutsch/
-    reisen.json          ← ein Thema eines Sprachpaares
+    alltag.json                ← ein Thema eines Sprachpaares
   russisch-deutsch/
-    reisen.json
+    alltag.json
 ```
 
-**Wortschatzdatei** (`wortschatz/englisch-deutsch/reisen.json`):
+**Wortschatzdatei** (`wortschatz/englisch-deutsch/alltag.json`, Ausschnitt):
 ```json
 {
-  "thema": "Reisen",
+  "thema": "Alltag",
   "woerter": [
-    { "id": "reisen-01", "fremd": "house", "deutsch": "das Haus", "slang": false },
-    { "id": "reisen-02", "fremd": "to chill", "deutsch": "chillen", "slang": true }
+    { "id": "alltag-01", "fremd": "house", "deutsch": "das Haus", "slang": false },
+    { "id": "alltag-13", "fremd": "chill", "deutsch": "chillen", "slang": true }
   ]
 }
 ```
 
-**Profildatei** (`daten/profile/profil-1.json`):
+**Profildatei** (`~/.vokabeltrainer/profile/profil-1.json`):
 ```json
 {
   "name": "Max",
   "lernstand": {
     "EN_DE": {
-      "reisen-01": { "richtig_in_folge": 2, "zuletzt_falsch": false, "antworten": 5, "richtige": 4 }
+      "alltag-01": { "richtig_in_folge": 2, "zuletzt_falsch": false, "antworten": 5, "richtige": 4 }
     },
     "DE_EN": {}
   }
@@ -110,7 +109,7 @@ Die Lernrichtung bestimmt nur, welche Seite eines Wortes als Frage gezeigt wird:
 | Lose Kopplung | Logikklassen hängen von den Schnittstellen IProfilSpeicher, ILernstandSpeicher und IWortschatz ab, nicht von den JSON-Klassen. |
 | Hohe Kohäsion | Jede Klasse hat einen Zweck: Profilverwaltung nur Profile, Lernfortschritt nur Auswertung, JsonWortschatz nur Laden des Wortschatzes. |
 | SRP (SOLID) | Prüfen einer Antwort liegt in der Aufgabe, Verbuchen im Lernstand, Speichern im Speicher – jede Klasse hat einen Grund, sich zu ändern. |
-| OCP (SOLID) | Ein neuer Aufgabentyp wird als weitere Unterklasse von Aufgabe ergänzt, ohne Lerneinheit oder UI zu ändern. |
+| OCP (SOLID) | Ein neuer Aufgabentyp wird als weitere Unterklasse von Aufgabe mit eigener Methode `pruefen()` ergänzt. Die vorhandenen Aufgabenklassen und die Auswertung der Antworten in der Lerneinheit bleiben unverändert; nur beim Erzeugen der Aufgaben kommt ein Fall dazu. |
 | ISP (SOLID) | Drei kleine Speicherschnittstellen statt einer großen; Profilverwaltung kennt nur IProfilSpeicher. |
 | DIP (SOLID) | Logik und Datenzugriff hängen beide von Abstraktionen ab; die konkreten Speicher werden beim Programmstart übergeben (ADR-04). |
 

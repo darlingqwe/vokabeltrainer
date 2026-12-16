@@ -8,7 +8,7 @@
 - Betrachtete Alternativen: SQLite-Datenbank (Standardbibliothek `sqlite3`), JSON-Dateien.
 
 ## Entscheidung
-Profile und Lernstand werden in lokalen JSON-Dateien (UTF-8) in einem Datenordner des Programms gespeichert, eine Datei je Profil. Geschrieben wird atomar: Die Daten werden zuerst in eine temporäre Datei geschrieben, die anschließend die alte Datei ersetzt.
+Profile und Lernstand werden in lokalen JSON-Dateien (UTF-8) im Benutzerverzeichnis gespeichert (`~/.vokabeltrainer/profile/`), eine Datei je Profil. Geschrieben wird atomar: Die Daten werden zuerst in eine temporäre Datei geschrieben, die anschließend die alte Datei ersetzt.
 
 Begründung: Für die kleine Datenmenge genügt JSON. Die Dateien sind lesbar und leicht zu prüfen. Das atomare Ersetzen verhindert beschädigte Dateien bei einem Abbruch. SQLite wäre robuster bei großen Datenmengen, bringt hier aber zusätzlichen Aufwand (Schema, SQL) ohne Nutzen.
 
