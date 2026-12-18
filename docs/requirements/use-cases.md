@@ -24,8 +24,8 @@
 | **Akteure** | Lernender |
 | **Auslöser** | Der Lernende wählt im Startmenü "Neues Profil". |
 | **Vorbedingungen** | Das Programm ist gestartet. |
-| **Nachbedingungen** | Das neue Profil ist gespeichert und erscheint in der Profilliste. |
-| **Szenario** | 1. Der Lernende wählt "Neues Profil". 2. Das System fragt nach einem Namen. 3. Der Lernende gibt einen Namen ein. 4. Das System prüft den Namen. 5. Das System speichert das Profil und zeigt die Profilliste. |
+| **Nachbedingungen** | Das neue Profil ist gespeichert, aktiv und erscheint in der Profilliste. |
+| **Szenario** | 1. Der Lernende wählt "Neues Profil". 2. Das System fragt nach einem Namen. 3. Der Lernende gibt einen Namen ein. 4. Das System prüft den Namen. 5. Das System speichert das Profil, meldet, dass es angelegt wurde, und zeigt das Hauptmenü mit dem neuen Profil als aktivem Profil. |
 | **Alternativen** | 4a. Der Name ist leer oder existiert bereits: Das System zeigt eine Meldung und kehrt zu Schritt 2 zurück. |
 | **Priorität / Häufigkeit** | siehe Priorisierung / niedrig (einmal je Nutzer) |
 | **User Stories** | US-01 |

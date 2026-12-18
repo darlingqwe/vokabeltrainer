@@ -101,4 +101,4 @@ Zwei Stakeholder haben unabhängig je 100 $ verteilt: der Entwickler (SH-02, zug
 | Der Lernende gewichtet EP-05 höher (20 $) als der Entwickler (17 $). | Interessenkonflikt (gering) | Entscheidung: EP-05 ist durch REQ-26 (Must) abgedeckt. REQ-25 bleibt Should (siehe nächste Zeile). |
 | Z1 (abwechslungsreiche Aufgaben) <-> Z4.1 (sofortige Wiederholung) | Interessenkonflikt | Kreative Lösung: Fehler werden erst am Ende der Lerneinheit wiederholt (UC-05). Zusätzlich Entscheidung: REQ-25 nur Should, da Z4 über Z4.2 erfüllt ist. |
 
-**Grenzen der Priorisierung:** Die 100-Dollar-Methode wurde nur mit zwei Personen durchgeführt. Die Gruppierung (MoSCoW) erzwingt keine Trade-offs, 25 der 33 funktionalen Anforderungen sind Must.
+**Grenzen der Priorisierung:** Die 100-Dollar-Methode wurde nur mit zwei Personen durchgeführt. Die Gruppierung (MoSCoW) erzwingt keine Trade-offs, 26 der 33 funktionalen Anforderungen sind Must.

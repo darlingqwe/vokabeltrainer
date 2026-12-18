@@ -12,7 +12,7 @@ Legende Spalte "Manuell": ✅ bestanden, ❌ nicht bestanden (mit Issue-Nummer),
 
 | AK | Eingaben | Erwartetes Ergebnis | Automatisierter Test | Manuell |
 |---|---|---|---|---|
-| AK-01.1 | erster Start ohne Profil, Name "Anna" | Meldung "Profil "Anna" wurde angelegt.", Hauptmenü mit "Anna" | `test_profilverwaltung.test_profil_anlegen`, `test_system.test_erster_start_legt_profil_an` | ✅ |
+| AK-01.1 | erster Start ohne Profil, Name "Anna", danach "Profil wechseln" | Meldung "Profil "Anna" wurde angelegt.", Hauptmenü "(Anna)"; unter "Profil wechseln" steht "Anna" in der Profilliste | `test_profilverwaltung.test_profil_anlegen`, `test_system.test_erster_start_legt_profil_an`, `test_system.test_profil_auswaehlen_nach_neustart` | ✅ |
 | AK-01.2 | Profil "Anna" existiert, "Neues Profil", Name "Anna" | Meldung "Ein Profil "Anna" existiert bereits.", erneute Eingabe | `test_profilverwaltung.test_doppelter_name_abgelehnt`, `test_system.test_leere_und_doppelte_namen_werden_abgelehnt` | ✅ |
 | AK-01.3 | "Neues Profil", leere Eingabe (nur Enter) | Meldung "Der Name darf nicht leer sein.", erneute Eingabe | `test_profilverwaltung.test_leerer_name_abgelehnt`, `test_system.test_leere_und_doppelte_namen_werden_abgelehnt` | ✅ |
 | AK-01.4 | Profil "Max" existiert, "Neues Profil", Name "max" | Meldung "existiert bereits", erneute Eingabe | `test_profilverwaltung.test_doppelter_name_ohne_gross_klein`, `test_system.test_leere_und_doppelte_namen_werden_abgelehnt` | ✅ |

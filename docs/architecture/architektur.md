@@ -55,7 +55,7 @@ Ein Verteilungsdiagramm ist nicht nötig: Das Programm läuft vollständig auf e
 |---|---|---|
 | [ADR-01](adr/ADR-01-schichtenarchitektur.md) | Schichtenarchitektur mit drei Schichten | akzeptiert |
 | [ADR-02](adr/ADR-02-json-dateien.md) | Speicherung in lokalen JSON-Dateien mit atomarem Schreiben | akzeptiert |
-| [ADR-03](adr/ADR-03-wortschatz-als-dateien.md) | Wortschatz als mitgelieferte Dateien je Lernrichtung und Thema | akzeptiert |
+| [ADR-03](adr/ADR-03-wortschatz-als-dateien.md) | Wortschatz als mitgelieferte Dateien je Sprachpaar und Thema | akzeptiert |
 | [ADR-04](adr/ADR-04-schnittstellen-als-abstrakte-klassen.md) | Schnittstellen zwischen den Schichten als abstrakte Klassen | akzeptiert |
 
 ## 4. Welche Architekturentscheidung unterstützt welche nicht-funktionale Anforderung?
