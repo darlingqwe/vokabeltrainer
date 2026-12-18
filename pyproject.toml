@@ -1,6 +1,6 @@
 [project]
 name = "vokabeltrainer"
-version = "0.9.0"
+version = "1.0.0"
 description = "Konsolenprogramm zum Lernen von Vokabeln mit Wiederholungslogik"
 requires-python = ">=3.12"
 

@@ -10,7 +10,7 @@ Die Teststufen richten sich nach den Folien "Qualitätssicherung I" (Folie 55).
 
 | Teststufe | Was wird getestet | Datei | Testdaten |
 |---|---|---|---|
-| Unit | einzelne Klassen der Logik und des Datenzugriffs isoliert | `test_modelle.py`, `test_aufgaben.py`, `test_profilverwaltung.py`, `test_lerneinheit.py`, `test_lernfortschritt.py`, `test_daten.py` | Testimplementierungen der Schnittstellen aus `fakes.py` (ADR-04), temporäre Ordner |
+| Unit / Komponente | einzelne Klassen und Module der Logik und des Datenzugriffs isoliert | `test_modelle.py`, `test_aufgaben.py`, `test_profilverwaltung.py`, `test_lerneinheit.py`, `test_lernfortschritt.py`, `test_daten.py` | Testimplementierungen der Schnittstellen aus `fakes.py` (ADR-04), temporäre Ordner |
 | Integration | Logik zusammen mit den echten JSON-Klassen und dem mitgelieferten Wortschatz | `test_integration.py` | temporärer Datenordner, echter Wortschatz |
 | System | das ganze Programm über die Konsole: Eingaben werden simuliert, die Ausgabe wird geprüft | `test_system.py` | temporärer Datenordner, echter Wortschatz |
 | Abnahme | Akzeptanzkriterien der User Stories | `akzeptanztests.md` | automatisiert über Unit- und Systemtests und zusätzlich manuell |

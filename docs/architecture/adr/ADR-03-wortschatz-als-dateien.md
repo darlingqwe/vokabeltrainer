@@ -1,4 +1,4 @@
-# ADR-03: Wortschatz als mitgelieferte Dateien je Lernrichtung und Thema
+# ADR-03: Wortschatz als mitgelieferte Dateien je Sprachpaar und Thema
 
 ## Kontext
 - Der Vokabeltrainer enthält vorbereitete Wörter, Phrasen und Slang. Nutzer geben keine eigenen Wörter ein (`vision.md`, W-04).

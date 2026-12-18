@@ -1,6 +1,6 @@
 # Testbericht
 
-Stand: 15.12.2026, Version v1.0
+Stand: 16.12.2026, Version v1.0
 
 Testumgebung: Windows 11, Python 3.15.3; macOS 27.2.1, Python 3.15.3
 
@@ -10,7 +10,7 @@ Getestet wurde nach dem Testkonzept (`testkonzept.md`) auf vier Stufen:
 
 | Teststufe | Datei(en) | Anzahl Tests |
 |---|---|---|
-| Unit | `test_modelle.py`, `test_aufgaben.py`, `test_profilverwaltung.py`, `test_lerneinheit.py`, `test_lernfortschritt.py`, `test_daten.py` | 42 |
+| Unit / Komponente | `test_modelle.py`, `test_aufgaben.py`, `test_profilverwaltung.py`, `test_lerneinheit.py`, `test_lernfortschritt.py`, `test_daten.py` | 42 |
 | Integration | `test_integration.py` | 4 |
 | System | `test_system.py` | 15 |
 | Code-Prüfung | `test_codepruefung.py` | 4 |

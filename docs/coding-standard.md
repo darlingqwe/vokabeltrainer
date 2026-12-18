@@ -10,9 +10,9 @@
 | Docstrings | Jedes Modul, jede Klasse und jede öffentliche Methode hat einen Docstring nach PEP 257; Bezug auf Anforderungen in Klammern (z. B. `(REQ-16)`) | Ruff (Regel D, Konvention pep257) |
 | Importe | sortiert: Standardbibliothek, dann eigene Module | Ruff (Regel I) |
 | Typen | Typangaben bei allen Parametern und Rückgabewerten öffentlicher Methoden | Code-Review |
-| Schichten | `print` und `input` nur im Paket `praesentation` (NFR-09); `logik` importiert nichts aus `daten` oder `praesentation` | Code-Review, Suche nach `print(` und `input(` |
+| Schichten | `print` und `input` nur im Paket `praesentation` (NFR-09); `logik` importiert nichts aus `daten` oder `praesentation` | Code-Review, automatisiert in `tests/test_codepruefung.py` |
 | Fehler | keine leeren `except`-Blöcke; erwartete Fehler als eigene Ausnahme (z. B. `ProfilError`) | Code-Review |
-| Tests | Unit-Tests mit `unittest` im Ordner `tests/`; Docstring nennt die geprüfte Anforderung | Ausführen der Tests, coverage |
+| Tests | Unit-, Integrations- und Systemtests mit `unittest` im Ordner `tests/`; Docstring nennt die geprüfte Anforderung | Ausführen der Tests, coverage |
 
 ## Werkzeuge
 
